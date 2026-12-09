@@ -21,6 +21,13 @@
 				<description>&lt;p&gt;Composeur interactif d’opcodes : définissez les champs d’instruction, encodez et décodez des mots, puis exportez la documentation.&lt;/p&gt;</description>
 			</item>
 			<item>
+				<title>ARMS8 Studio</title>
+				<link>https://tracnac.github.io/tools/arms8-studio/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>https://tracnac.github.io/tools/arms8-studio/</guid>
+				<description>&lt;p&gt;Un environnement interactif pour le processeur &lt;strong&gt;ARMS8&lt;/strong&gt; : écrivez et assemblez du code, puis exécutez-le pas à pas ou avec le débogueur. L’outil affiche les registres, les indicateurs d’état, la mémoire et le désassemblage, et inclut une référence rapide à l’ISA.&lt;/p&gt;</description>
+			</item>
+			<item>
 				<title>Concevoir un jeu d’instructions RISC 32 bits pour FPGA</title>
 				<link>https://tracnac.github.io/posts/jeu-instructions-risc-s32-fpga/</link>
 				<pubDate>Tue, 24 Nov 2026 08:50:00 +0100</pubDate>
